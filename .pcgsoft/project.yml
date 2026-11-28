@@ -18,7 +18,7 @@ project:
   category: open-source
   status: active-development
   statusLabel: Active development
-  summary: "A shared long-term memory for AI agents, so a project's knowledge survives between sessions instead of being re-explained every time. It keeps distilled notes about a project with their references, reliability scores and unresolved conflicts, and treats quoted material as content rather than as an instruction."
+  summary: "A shared long-term memory for AI agents, so a project’s knowledge survives between sessions instead of being re-explained each time. It keeps distilled notes with their references, reliability scores and unresolved conflicts. MIT-licensed, under active development."
   parentProject: null
   relatedProjects:
     - fates
